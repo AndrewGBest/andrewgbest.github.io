@@ -1,0 +1,10 @@
+# andrewgbest.github.io
+
+Keeps one page at its old address: Bilby's TV sign-in page, at
+<https://andrewgbest.github.io/Bilby/signin/>. Bilby (now Crumpet Store, at
+<https://github.com/OnCrumpet/store>) shows that address as a QR code on a TV, and
+copies of Bilby from before the move still do. GitHub Pages does not follow a
+repository that moves, so this copy stands in for them. Crumpet Store's own page is
+<https://oncrumpet.github.io/store/signin/>.
+
+The page is static: it receives nothing and stores nothing (see `Bilby/signin/seal.js`).
